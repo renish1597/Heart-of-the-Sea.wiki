@@ -38,3 +38,24 @@ Monana
 ![Monana](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/moana-1.jpg)
 Win Level 
 ![Win Level](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/winLevel1.jpg)
+
+Card 1 
+![Card 1](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card1.png)
+
+Card 2
+![Card 2](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card2.png)
+Card 3
+![Card 3](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card3.png)
+Card 4
+![Card 4](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card4.png)
+Card 5
+![Card 5](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card5.png)
+Card 6
+![Card 6](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card6.png)
+Card 7
+![Card 7](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card7.png)
+Card 8
+![Card 8](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card8.png)
+Card 9
+![Card 9](https://github.com/renish1597/Heart-of-the-Sea/tree/master/Heart-of-the-Sea/HeartOfTheSea/Resources/card9.png)
+
