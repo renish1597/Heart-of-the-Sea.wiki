@@ -1,4 +1,4 @@
-Assets Game Page
+<h2>Assets Game Page </h2>
 
 Star Fish
 ![Star](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Star.jpg)
