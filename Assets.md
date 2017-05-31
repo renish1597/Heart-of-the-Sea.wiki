@@ -29,4 +29,12 @@ NarWhal
 Oyster
 ![Oyster](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Oyster.jpg)
 Puffer
-![Puffer](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Puffer.jpg)
+![Puffer](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Puffer.JPG)
+Shell
+![Shell](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Shell.jpg)
+Shrimp
+![Shrimp](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Shrimp.JPG)
+Monana
+![Monana](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/moana-1.jpg)
+Win Level 
+![Win Level](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/winLevel1.jpg)
