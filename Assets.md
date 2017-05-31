@@ -11,3 +11,22 @@ Background Image
 
 Dolphin
 ![Dolphin](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Dolphin.jpg)
+
+Eel
+
+![Eel](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Eel.JPG)
+
+Heart 1 
+![Heart 1](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Heart_1.JPG)
+Heart 2 
+![Heart 1](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Heart_2.JPG)
+Heart 3
+![Heart 1](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Heart_3.JPG)
+Heart 4
+![Heart 1](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Heart_4.JPG)
+NarWhal
+![NarWal](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Narwhal.JPG)
+Oyster
+![Oyster](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Oyster.jpg)
+Puffer
+![Puffer](https://github.com/renish1597/Heart-of-the-Sea/blob/master/Heart-of-the-Sea/Resources/Images/Puffer.jpg)
