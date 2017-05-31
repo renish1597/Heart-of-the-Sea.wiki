@@ -1,8 +1,3 @@
-Heart of the Sea is a memory Based Game that is based around The Disney Movie Moana 
-The Game works on matching two of the same kind of Sea Creatures on Cards.
+This game is inspired by the Disney movie “Moana”. The main objective of this game is to find the heart of the sea. The problem is narrated as a story and it begins as follows.
+ The mother nature is the creator of our land and sea. Zozo the pirate, has stolen the heart of the sea and sold it to a crab called Crusty. Now the world has faced a great danger. All the islands are destroying and mother nature slowly dies. The player volunteer herself/himself to save the world. To save the world she/he should do a matching object game. It’s a simple sea creature (shells, jelly fish, star fish, turtles etc.) matching memory game which will allow user to match three objects to score marks. The player must score up to a certain level to get through each level. After winning each level they get credits. By using those credits, they can purchase the part of the heart from Crusty. After completing all the levels, they will be able to complete the heart and by doing so they win the game.
  
-Once all each 8 pairs are matched the player will then move to the next level and collect 1 Piece of the Heart of the Sea.
-
-The Second level will then contain 10 pairs and the Time which it takes to find each pair will effect the score. 
-
-The final Level involves 12 pairs and a bigger focus on meeting time constraints. 
