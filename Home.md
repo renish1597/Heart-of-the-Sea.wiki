@@ -1,6 +1,6 @@
 Welcome to the Heart-of-the-Sea wiki!
 
-[Overview of The GamePlay](https://github.com/Butch78/BattleShips/wiki/Overview-Of-The-GamePlay) 
+[Overview of The GamePlay](https://github.com/renish1597/Heart-of-the-Sea/wiki/Overview-Of-The-GamePlay) 
 
 [Game Screens and Flow](https://github.com/Butch78/BattleShips/wiki/Game-Screens-and-Flow) 
 
